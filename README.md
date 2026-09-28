@@ -1,6 +1,6 @@
 # Geometric-to-Semantic Spherical Transfer Learning for Cortical Sulci Labeling
 
-Paper published in MICCAI 2026 (Oral Presentation on Wednesday , September 30th) : https://arxiv.org/abs/2609.12627
+**Paper published in MICCAI 2026 (Oral Presentation on Wednesday , September 30th) : https://arxiv.org/abs/2609.12627**
 
 Official implementation for exhaustive cortical sulci labeling in data-scarce regimes (N=62). The framework utilizes a self-supervised spherical encoder pre-trained on ≈ 30,000 UK Biobank subjects, adapted for semantic fine-tuning via a soft-initialized Topological Prior Injector (TPI).
 
